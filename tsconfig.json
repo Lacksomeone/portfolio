@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "moduleResolution": "node",
+    "types": ["node"],
+    "lib": ["DOM", "ESNext"]
+  }
+}
